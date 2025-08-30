@@ -1,0 +1,16 @@
+<suite name="LoginCrossBrowserSuite" parallel="tests" thread-count="2">
+  <test name="ChromeLoginTest">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.ejemplo.qa.PruebaLoginCrossBrowser"/>
+    </classes>
+  </test>
+
+  <test name="FirefoxLoginTest">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.ejemplo.qa.PruebaLoginCrossBrowser"/>
+    </classes>
+  </test>
+</suite>
+
